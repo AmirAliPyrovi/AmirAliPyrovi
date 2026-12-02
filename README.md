@@ -1,56 +1,78 @@
+👋 Hi, I'm AmirAli Peyrovi
 
-<div align="center">
+Web Developer | Cybersecurity Enthusiast
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:2563EB,100:7C3AED&height=180&section=header&text=AmirAli%20Pyrovi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Cybersecurity%20Enthusiast&descSize=15&descAlignY=58" width="100%" />
+I build modern web applications and explore the world of cybersecurity.
 
-</div>
+I'm passionate about programming, problem-solving, web technologies, and learning how to build more secure applications.
 
-## 👋 About Me
+---
 
-### Hi, I'm AmirAli 👨‍💻
+🚀 About Me
 
-- 💻 Software Engineer interested in Web Development
-- 🚀 Working with Frontend and Backend technologies
-- 🔐 Passionate about Cybersecurity and Information Security
-- 🐧 Exploring Linux, Kali Linux and Security Tools
-- 📚 Always learning, building and improving my skills
+- 💻 Interested in Web Development and Cybersecurity
+- 🌐 Focused on JavaScript, PHP and modern web technologies
+- 🔐 Exploring Linux, Web Security and Cybersecurity
+- 🛠️ Building practical projects and improving my skills
+- 📚 Always learning, building and experimenting
 
-## 🌐 Socials
+---
 
-<p>
-<a href="https://github.com/AmirAliPyrovi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://t.me/Amir_Web_Coder"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/amirali-pyrovi-640773448/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://amirpyroviweb.ir"><img src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-</p>
+🧰 Tech Stack
 
-## 🛠️ Tech Stack
+Languages & Web
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,wordpress,figma,linux,kali&theme=dark" />
-</p>
+- HTML5
+- CSS3
+- JavaScript
+- PHP
+- Python
 
-#
-## 📊 GitHub Stats
+Database & CMS
 
-<div align="center">
+- MySQL
+- WordPress
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=AmirAliPyrovi&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=false&border_radius=12" />
+Tools & Environment
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirAliPyrovi&layout=compact&theme=tokyonight&hide_border=false&border_radius=12" />
+- Git & GitHub
+- Linux
+- Kali Linux
+- VS Code
 
-</div>
+---
 
-## 📈 Contribution Graph
+📌 Featured Projects
 
-<div align="center">
+Project| Description
+FrontOS| Web-based operating system concept
+FrontShop| Frontend shopping project
+Page3d| Web design project
+PriceLive| Python-based price project
+Football| Python project
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AmirAliPyrovi&theme=tokyo-night&hide_border=false&radius=12" width="100%" />
+---
 
-</div>
+🎯 Currently Learning
 
-<div align="center">
+- JavaScript OOP
+- Web Application Security
+- Linux & Networking
+- Cybersecurity Fundamentals
 
-### ⚡ LEARN · BUILD · SECURE
+---
 
-</div>
+🌐 Connect With Me
+
+- GitHub: "@AmirAliPyrovi" (https://github.com/AmirAliPyrovi)
+- LinkedIn: "Amirali Peyrovi" (https://www.linkedin.com/in/amirali-pyrovi-640773448/)
+- Website: "amirpyroviweb.ir" (https://amirpyroviweb.ir)
+- Telegram: "@Amir_Web_Coder" (https://t.me/Amir_Web_Coder)
+
+---
+
+💬 My Philosophy
+
+«Learn continuously. Build consistently. Secure everything.»
+
+Thanks for visiting my profile!
