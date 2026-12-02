@@ -30,21 +30,22 @@
 <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,wordpress,figma,linux,kali&theme=dark" />
 </p>
 
+#
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=AmirAliPyrovi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=AmirAliPyrovi&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=false&border_radius=12" />
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirAliPyrovi&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirAliPyrovi&layout=compact&theme=tokyonight&hide_border=false&border_radius=12" />
 
 </div>
 
-## 📈 Contribution Activity
+## 📈 Contribution Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AmirAliPyrovi&theme=tokyo-night&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AmirAliPyrovi&theme=tokyo-night&hide_border=false&radius=12" width="100%" />
 
 </div>
 
