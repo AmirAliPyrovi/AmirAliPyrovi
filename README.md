@@ -1,98 +1,55 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,40:1D4ED8,100:9333EA&text=AMIRALI%20PEYROVI&fontSize=45&fontColor=FFFFFF&stroke=38BDF8&strokeWidth=1&animation=fadeIn&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Cybersecurity%20Enthusiast&descSize=13&descAlignY=70" width="100%"/>
-
-# 💻 Software Engineer
-### 🚀 Full-Stack Developer | 🔐 Cybersecurity Enthusiast
-
-Building applications, exploring technology, and learning cybersecurity.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/AmirAliPyrovi)
-[![Website](https://img.shields.io/badge/Website-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amirpyroviweb.ir)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:2563EB,100:7C3AED&height=180&section=header&text=AmirAli%20Pyrovi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Cybersecurity%20Enthusiast&descSize=15&descAlignY=58" width="100%" />
 
 </div>
 
----
+## 👋 About Me
 
-## 👨‍💻 About Me
+### Hi, I'm AmirAli 👨‍💻
 
-- 💻 Software Engineer interested in Full-Stack Development.
-- 🌐 Building modern web applications.
-- 🔐 Exploring Cybersecurity and Web Security.
-- 🐧 Working with Linux and Kali Linux.
-- 🎨 Familiar with UI/UX design using Figma.
-- 🚀 Always learning and building new things.
+- 💻 Software Engineer interested in Web Development
+- 🚀 Working with Frontend and Backend technologies
+- 🔐 Passionate about Cybersecurity and Information Security
+- 🐧 Exploring Linux, Kali Linux and Security Tools
+- 📚 Always learning, building and improving my skills
 
----
-
-## 🛠️ Skills & Technologies
-
-### 🌐 Frontend Development
+## 🌐 Socials
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js" />
+<a href="https://github.com/AmirAliPyrovi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://t.me/Amir_Web_Coder"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/amirali-pyrovi-640773448/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://amirpyroviweb.ir"><img src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
 
-### ⚙️ Backend & Database
+## 🛠️ Tech Stack
 
 <p>
-<img src="https://skillicons.dev/icons?i=php,mysql" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,wordpress,figma,linux,kali&theme=dark" />
 </p>
 
-### 🎨 Design
-
-<p>
-<img src="https://skillicons.dev/icons?i=figma" />
-</p>
-
-### 🐧 Operating Systems & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=linux,kali,git,github,vscode" />
-</p>
-
----
-
-## 🔐 Cybersecurity
-
-<p>
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=FCC624"/>
-<img src="https://img.shields.io/badge/Web_Security-7C3AED?style=for-the-badge&logo=owasp&logoColor=white"/>
-<img src="https://img.shields.io/badge/Networking-0891B2?style=for-the-badge&logo=cisco&logoColor=white"/>
-</p>
-
----
-
-## 📊 GitHub Statistics
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=AmirAliPyrovi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A78BFA"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=AmirAliPyrovi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<br/>
-
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirAliPyrovi&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8"/>
-
-<br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=AmirAliPyrovi&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=A855F7&currStreakLabel=38BDF8"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirAliPyrovi&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
----
-
-## 🌐 Connect With Me
+## 📈 Contribution Activity
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/AmirAliPyrovi)
-[![Website](https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amirpyroviweb.ir)
-[![Telegram](https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Amir_Web_Coder)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AmirAliPyrovi&theme=tokyo-night&hide_border=true" width="100%" />
+
+</div>
+
+<div align="center">
 
 ### ⚡ LEARN · BUILD · SECURE
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:1D4ED8,100:020617&height=110&section=footer" width="100%"/>
 
 </div>
